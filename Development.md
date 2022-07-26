@@ -1,6 +1,6 @@
-* Hardware
-* Tools
-* Coding
-* Flashing
-* Debugging
-* Workflow
+# Hardware
+# Tools
+# Coding
+# Flashing
+# Debugging
+# Workflow
